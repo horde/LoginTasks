@@ -15,15 +15,15 @@
         "upgrade",
         "housekeeping"
     ],
-    "time": "2026-06-27",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^8",
-        "horde/translation": "^3 || dev-FRAMEWORK_6_0"
+        "horde/translation": "^3"
     },
     "require-dev": {},
     "suggest": {
-        "horde/date": "^3 || dev-FRAMEWORK_6_0"
+        "horde/date": "^3"
     },
     "autoload": {
         "psr-0": {
@@ -43,7 +43,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "3.x-dev"
+            "dev-FRAMEWORK_6_1": "3.x-dev"
         }
     }
 }
